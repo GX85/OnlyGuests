@@ -1,14 +1,14 @@
 // Свежие рейтинги от ИИ-агентов OnlyGuests (tools/agent_update.py). Обновляется автоматически.
-window.LIVE_META = {"geoAt": "2026-11-28T11:41:31Z", "geoChecked": 150, "geoMoved": 0};
+window.LIVE_META = {"geoAt": "2026-11-29T11:52:35Z", "geoChecked": 150, "geoMoved": 0};
 window.LIVE = {
  "101-dump": {
-  "geoAt": "2026-11-23T12:19:53Z"
+  "geoAt": "2026-11-29T11:50:15Z"
  },
  "127-1": {
   "geoAt": "2026-11-28T11:41:10Z"
  },
  "27-whiskey-bar": {
-  "geoAt": "2026-11-23T12:19:54Z"
+  "geoAt": "2026-11-29T11:50:16Z"
  },
  "a-tea": {
   "geoAt": "2026-11-25T12:43:43Z"
@@ -20,7 +20,7 @@ window.LIVE = {
   "geoAt": "2026-11-27T12:04:22Z"
  },
  "abo-burger": {
-  "geoAt": "2026-11-23T12:19:33Z"
+  "geoAt": "2026-11-29T11:49:56Z"
  },
  "acxaha": {
   "geoAt": "2026-11-24T13:36:31Z"
@@ -91,7 +91,7 @@ window.LIVE = {
   "geoAt": "2026-11-28T11:40:48Z"
  },
  "all-saints-bar": {
-  "geoAt": "2026-11-23T12:19:56Z"
+  "geoAt": "2026-11-29T11:50:18Z"
  },
  "allmix-doner": {
   "geoAt": "2026-11-24T13:35:53Z"
@@ -112,16 +112,16 @@ window.LIVE = {
   "geoAt": "2026-11-24T13:33:40Z"
  },
  "altyn-saqa-bilyard": {
-  "geoAt": "2026-11-23T12:19:57Z"
+  "geoAt": "2026-11-29T11:50:19Z"
  },
  "alye-parusa": {
   "geoAt": "2026-11-26T12:20:15Z"
  },
  "amber-bar-and-beer": {
-  "geoAt": "2026-11-23T12:19:59Z"
+  "geoAt": "2026-11-29T11:50:21Z"
  },
  "americano": {
-  "geoAt": "2026-11-23T12:20:00Z"
+  "geoAt": "2026-11-29T11:50:22Z"
  },
  "ami": {
   "geoAt": "2026-11-28T11:39:43Z"
@@ -238,7 +238,7 @@ window.LIVE = {
   "geoAt": "2026-11-28T11:41:18Z"
  },
  "baharat": {
-  "geoAt": "2026-11-23T12:19:26Z"
+  "geoAt": "2026-11-29T11:49:48Z"
  },
  "bakelove": {
   "geoAt": "2026-11-24T13:33:28Z"
@@ -247,31 +247,31 @@ window.LIVE = {
   "geoAt": "2026-11-27T12:05:10Z"
  },
  "bar-kvartira-148-2": {
-  "geoAt": "2026-11-23T12:21:36Z"
+  "geoAt": "2026-11-29T11:51:58Z"
  },
  "bar-no-7": {
-  "geoAt": "2026-11-23T12:20:01Z"
+  "geoAt": "2026-11-29T11:50:24Z"
  },
  "bar-suzanna": {
-  "geoAt": "2026-11-23T12:20:03Z"
+  "geoAt": "2026-11-29T11:50:25Z"
  },
  "barakat-burger": {
-  "geoAt": "2026-11-23T12:19:35Z"
+  "geoAt": "2026-11-29T11:49:58Z"
  },
  "barazh": {
-  "geoAt": "2026-11-23T12:21:38Z"
+  "geoAt": "2026-11-29T11:51:59Z"
  },
  "barista-coffee": {
   "geoAt": "2026-11-25T12:43:54Z"
  },
  "bariton": {
-  "geoAt": "2026-11-23T12:20:04Z"
+  "geoAt": "2026-11-29T11:50:26Z"
  },
  "barmaglot": {
   "geoAt": "2026-11-28T11:40:31Z"
  },
  "barmaglot-2": {
-  "geoAt": "2026-11-23T12:21:39Z"
+  "geoAt": "2026-11-29T11:52:00Z"
  },
  "basilic": {
   "district": "Алмалинский",
@@ -299,7 +299,7 @@ window.LIVE = {
   "geoAt": "2026-11-24T13:35:42Z"
  },
  "bbb": {
-  "geoAt": "2026-11-23T12:21:41Z"
+  "geoAt": "2026-11-29T11:52:02Z"
  },
  "beautymania": {
   "geoAt": "2026-11-24T13:33:41Z"
@@ -329,7 +329,7 @@ window.LIVE = {
   "geoAt": "2026-11-28T11:40:04Z"
  },
  "bergamot": {
-  "geoAt": "2026-11-23T12:20:06Z"
+  "geoAt": "2026-11-29T11:50:28Z"
  },
  "big-apple": {
   "geoAt": "2026-11-25T12:43:58Z"
@@ -341,7 +341,7 @@ window.LIVE = {
   "geoAt": "2026-11-27T12:07:49Z"
  },
  "bilyard": {
-  "geoAt": "2026-11-23T12:21:42Z"
+  "geoAt": "2026-11-29T11:52:03Z"
  },
  "biskvit": {
   "geoAt": "2026-11-24T13:33:32Z"
@@ -353,10 +353,10 @@ window.LIVE = {
   "geoAt": "2026-11-25T12:45:23Z"
  },
  "bla-bla-bar": {
-  "geoAt": "2026-11-23T12:21:44Z"
+  "geoAt": "2026-11-29T11:52:04Z"
  },
  "black-market": {
-  "geoAt": "2026-11-23T12:20:07Z"
+  "geoAt": "2026-11-29T11:50:29Z"
  },
  "black-star-burger": {
   "geoAt": "2026-11-24T13:35:28Z"
@@ -393,7 +393,7 @@ window.LIVE = {
   "geoAt": "2026-11-25T12:45:25Z"
  },
  "bremen": {
-  "geoAt": "2026-11-23T12:20:09Z"
+  "geoAt": "2026-11-29T11:50:30Z"
  },
  "bretsel": {
   "geoAt": "2026-11-24T13:33:36Z"
@@ -414,7 +414,7 @@ window.LIVE = {
   "geoAt": "2026-11-28T11:39:38Z"
  },
  "bunker-bar": {
-  "geoAt": "2026-11-23T12:20:10Z"
+  "geoAt": "2026-11-29T11:50:32Z"
  },
  "burger-house": {
   "geoAt": "2026-11-24T13:35:29Z"
@@ -438,7 +438,7 @@ window.LIVE = {
   "geoAt": "2026-11-24T13:34:23Z"
  },
  "cafe-vip": {
-  "geoAt": "2026-11-23T12:20:12Z"
+  "geoAt": "2026-11-29T11:50:33Z"
  },
  "cafe-vostok": {
   "geoAt": "2026-11-24T13:36:38Z"
@@ -464,7 +464,7 @@ window.LIVE = {
   "geoAt": "2026-11-28T11:40:01Z"
  },
  "cesky-pivovar": {
-  "geoAt": "2026-11-23T12:20:13Z"
+  "geoAt": "2026-11-29T11:50:34Z"
  },
  "chacha": {
   "geoAt": "2026-11-26T12:19:49Z"
@@ -500,7 +500,7 @@ window.LIVE = {
   "geoAt": "2026-11-23T12:22:24Z"
  },
  "chechil-pub": {
-  "geoAt": "2026-11-23T12:20:15Z"
+  "geoAt": "2026-11-29T11:50:36Z"
  },
  "chefs-sweets": {
   "geoAt": "2026-11-25T12:45:27Z"
@@ -512,7 +512,7 @@ window.LIVE = {
   "geoAt": "2026-11-26T12:19:50Z"
  },
  "chicken-point": {
-  "geoAt": "2026-11-23T12:19:01Z"
+  "geoAt": "2026-11-29T11:49:24Z"
  },
  "chicken-republic": {
   "geoAt": "2026-11-26T12:19:14Z"
@@ -524,7 +524,7 @@ window.LIVE = {
   "geoAt": "2026-11-26T12:19:51Z"
  },
  "china-town": {
-  "geoAt": "2026-11-23T12:20:16Z"
+  "geoAt": "2026-11-29T11:50:38Z"
  },
  "chingu": {
   "geoAt": "2026-11-28T11:38:29Z"
@@ -542,7 +542,7 @@ window.LIVE = {
   "geoAt": "2026-11-28T11:38:17Z"
  },
  "circle-bar": {
-  "geoAt": "2026-11-23T12:20:18Z"
+  "geoAt": "2026-11-29T11:50:39Z"
  },
  "city-hub": {
   "geoAt": "2026-11-24T13:36:41Z"
@@ -619,7 +619,7 @@ window.LIVE = {
   "movedAt": "2026-10-31T09:32:47Z"
  },
  "community-bar": {
-  "geoAt": "2026-11-23T12:20:19Z"
+  "geoAt": "2026-11-29T11:50:40Z"
  },
  "como": {
   "geoAt": "2026-11-26T12:19:19Z"
@@ -634,10 +634,10 @@ window.LIVE = {
   "geoAt": "2026-11-27T12:07:53Z"
  },
  "craft": {
-  "geoAt": "2026-11-23T12:20:20Z"
+  "geoAt": "2026-11-29T11:50:42Z"
  },
  "craft-kitchen-bar": {
-  "geoAt": "2026-11-23T12:20:22Z"
+  "geoAt": "2026-11-29T11:50:43Z"
  },
  "crazy-chicken": {
   "geoAt": "2026-11-28T11:41:19Z"
@@ -646,13 +646,13 @@ window.LIVE = {
   "geoAt": "2026-11-25T12:45:30Z"
  },
  "cu-abaya": {
-  "geoAt": "2026-11-23T12:19:49Z"
+  "geoAt": "2026-11-29T11:50:11Z"
  },
  "cu-bogenbay-batyra": {
-  "geoAt": "2026-11-23T12:19:50Z"
+  "geoAt": "2026-11-29T11:50:13Z"
  },
  "cu-zhibek-zholy": {
-  "geoAt": "2026-11-23T12:19:51Z"
+  "geoAt": "2026-11-29T11:50:14Z"
  },
  "cubanos-sandwich": {
   "geoAt": "2026-11-24T13:35:30Z"
@@ -664,7 +664,7 @@ window.LIVE = {
   "geoAt": "2026-11-27T12:06:33Z"
  },
  "da-vinchik": {
-  "geoAt": "2026-11-23T12:21:45Z"
+  "geoAt": "2026-11-29T11:52:06Z"
  },
  "daikon": {
   "geoAt": "2026-11-24T13:34:25Z"
@@ -700,7 +700,7 @@ window.LIVE = {
   "geoAt": "2026-11-24T13:35:08Z"
  },
  "dddoner": {
-  "geoAt": "2026-11-23T12:19:23Z"
+  "geoAt": "2026-11-29T11:49:45Z"
  },
  "de-zhuang": {
   "geoAt": "2026-11-28T11:38:08Z"
@@ -739,7 +739,7 @@ window.LIVE = {
   "geoAt": "2026-11-24T13:34:15Z"
  },
  "dimash-market": {
-  "geoAt": "2026-11-22T11:13:01Z"
+  "geoAt": "2026-11-29T11:49:03Z"
  },
  "dinara": {
   "geoAt": "2026-11-25T12:43:10Z"
@@ -802,7 +802,7 @@ window.LIVE = {
   "geoAt": "2026-11-24T13:36:23Z"
  },
  "doner-na-abaya": {
-  "geoAt": "2026-11-23T12:19:24Z"
+  "geoAt": "2026-11-29T11:49:46Z"
  },
  "doner-na-abaya-2": {
   "geoAt": "2026-11-27T12:06:27Z"
@@ -811,7 +811,7 @@ window.LIVE = {
   "geoAt": "2026-11-27T12:06:47Z"
  },
  "doner-na-makataeva": {
-  "geoAt": "2026-11-23T12:19:21Z"
+  "geoAt": "2026-11-29T11:49:44Z"
  },
  "doner-na-satbaeva": {
   "geoAt": "2026-11-27T12:06:28Z"
@@ -868,7 +868,7 @@ window.LIVE = {
   "geoAt": "2026-11-27T12:03:43Z"
  },
  "dym": {
-  "geoAt": "2026-11-23T12:21:47Z"
+  "geoAt": "2026-11-29T11:52:07Z"
  },
  "east-cuisine": {
   "geoAt": "2026-11-28T11:40:10Z"
@@ -889,7 +889,7 @@ window.LIVE = {
   "geoAt": "2026-11-24T13:36:50Z"
  },
  "empire-karaoke": {
-  "geoAt": "2026-11-23T12:20:23Z"
+  "geoAt": "2026-11-29T11:50:45Z"
  },
  "esentai-gourmet-coffee": {
   "geoAt": "2026-11-28T11:40:03Z"
@@ -913,7 +913,7 @@ window.LIVE = {
   "geoAt": "2026-11-27T12:06:09Z"
  },
  "feniks-pab": {
-  "geoAt": "2026-11-23T12:22:15Z"
+  "geoAt": "2026-11-29T11:52:35Z"
  },
  "fettuccine": {
   "geoAt": "2026-11-25T12:45:36Z"
@@ -937,7 +937,7 @@ window.LIVE = {
   "geoAt": "2026-11-25T12:42:16Z"
  },
  "forbes": {
-  "geoAt": "2026-11-23T12:20:24Z"
+  "geoAt": "2026-11-29T11:50:46Z"
  },
  "fort-vernyi": {
   "geoAt": "2026-11-26T12:16:45Z"
@@ -955,7 +955,7 @@ window.LIVE = {
   "geoAt": "2026-11-28T11:39:32Z"
  },
  "friends": {
-  "geoAt": "2026-11-23T12:20:26Z"
+  "geoAt": "2026-11-29T11:50:48Z"
  },
  "friends-bar-terrace": {
   "geoAt": "2026-11-28T11:40:40Z"
@@ -973,7 +973,7 @@ window.LIVE = {
   "geoAt": "2026-11-26T12:16:49Z"
  },
  "gallery-lounge-bar": {
-  "geoAt": "2026-11-23T12:20:27Z"
+  "geoAt": "2026-11-29T11:50:49Z"
  },
  "galmart": {
   "geoAt": "2026-11-24T13:33:50Z"
@@ -1016,13 +1016,13 @@ window.LIVE = {
   "geoAt": "2026-11-28T11:38:23Z"
  },
  "grill-pizza-bar": {
-  "geoAt": "2026-11-23T12:20:28Z"
+  "geoAt": "2026-11-29T11:50:50Z"
  },
  "grill-pub-chestnyy": {
   "geoAt": "2026-11-26T12:16:48Z"
  },
  "grizzly": {
-  "geoAt": "2026-11-23T12:20:30Z"
+  "geoAt": "2026-11-29T11:50:52Z"
  },
  "gruzinskiy-dvor": {
   "geoAt": "2026-11-25T12:43:08Z"
@@ -1069,13 +1069,13 @@ window.LIVE = {
   "geoAt": "2026-11-24T13:35:32Z"
  },
  "hardee-s-3": {
-  "geoAt": "2026-11-23T12:19:03Z"
+  "geoAt": "2026-11-29T11:49:25Z"
  },
  "harissa": {
   "geoAt": "2026-11-28T11:38:00Z"
  },
  "harrat-s": {
-  "geoAt": "2026-11-23T12:20:31Z"
+  "geoAt": "2026-11-29T11:50:53Z"
  },
  "hayat-turkish-fast-food": {
   "geoAt": "2026-11-24T13:34:34Z"
@@ -1096,16 +1096,16 @@ window.LIVE = {
   "geoAt": "2026-11-23T12:22:20Z"
  },
  "holiday": {
-  "geoAt": "2026-11-22T11:13:02Z"
+  "geoAt": "2026-11-29T11:49:05Z"
  },
  "holiday-2": {
   "geoAt": "2026-11-24T13:33:54Z"
  },
  "hoper-s": {
-  "geoAt": "2026-11-23T12:20:34Z"
+  "geoAt": "2026-11-29T11:50:55Z"
  },
  "hopersbar": {
-  "geoAt": "2026-11-23T12:20:33Z"
+  "geoAt": "2026-11-29T11:50:54Z"
  },
  "horoshiy-god": {
   "geoAt": "2026-11-27T12:07:08Z"
@@ -1126,7 +1126,7 @@ window.LIVE = {
   "geoAt": "2026-11-26T12:19:57Z"
  },
  "house-of-fuller-s": {
-  "geoAt": "2026-11-23T12:20:36Z"
+  "geoAt": "2026-11-29T11:50:57Z"
  },
  "i-m": {
   "geoAt": "2026-11-24T13:35:33Z"
@@ -1150,7 +1150,7 @@ window.LIVE = {
   "geoAt": "2026-11-24T13:34:37Z"
  },
  "ivi": {
-  "geoAt": "2026-11-22T11:13:04Z"
+  "geoAt": "2026-11-29T11:49:06Z"
  },
  "j-z-peking-duck": {
   "geoAt": "2026-11-26T12:16:51Z"
@@ -1198,10 +1198,10 @@ window.LIVE = {
   "geoAt": "2026-11-26T12:19:23Z"
  },
  "kannam-chicken-2": {
-  "geoAt": "2026-11-23T12:19:04Z"
+  "geoAt": "2026-11-29T11:49:27Z"
  },
  "karaoke-bar-hot2be": {
-  "geoAt": "2026-11-23T12:21:50Z"
+  "geoAt": "2026-11-29T11:52:10Z"
  },
  "karima": {
   "geoAt": "2026-11-28T11:38:24Z"
@@ -1285,11 +1285,11 @@ window.LIVE = {
   "geoAt": "2026-11-26T12:18:33Z"
  },
  "kowloon": {
-  "geoAt": "2026-11-23T12:20:37Z"
+  "geoAt": "2026-11-29T11:50:58Z"
  },
  "krasnodarskiy-paren": {
   "district": "Бостандыкский",
-  "geoAt": "2026-11-23T12:19:29Z",
+  "geoAt": "2026-11-29T11:49:52Z",
   "lat": 43.241975,
   "lon": 76.945382,
   "movedAt": "2026-10-31T09:33:59Z"
@@ -1397,7 +1397,7 @@ window.LIVE = {
   "geoAt": "2026-11-24T13:35:14Z"
  },
  "le-janbyr-bar": {
-  "geoAt": "2026-11-23T12:20:38Z"
+  "geoAt": "2026-11-29T11:51:00Z"
  },
  "lenore-pub": {
   "geoAt": "2026-11-28T11:39:22Z"
@@ -1418,13 +1418,13 @@ window.LIVE = {
   "geoAt": "2026-11-25T12:43:47Z"
  },
  "lik-beer": {
-  "geoAt": "2026-11-23T12:20:40Z"
+  "geoAt": "2026-11-29T11:51:02Z"
  },
  "line-brew": {
   "geoAt": "2026-11-27T12:05:23Z"
  },
  "line-brew-mix": {
-  "geoAt": "2026-11-23T12:20:41Z"
+  "geoAt": "2026-11-29T11:51:03Z"
  },
  "line-brew-reserve": {
   "geoAt": "2026-11-28T11:38:15Z"
@@ -1433,7 +1433,7 @@ window.LIVE = {
   "geoAt": "2026-11-28T11:38:56Z"
  },
  "loop": {
-  "geoAt": "2026-11-23T12:20:43Z"
+  "geoAt": "2026-11-29T11:51:04Z"
  },
  "luckee-yu": {
   "geoAt": "2026-11-27T12:04:59Z"
@@ -1445,13 +1445,13 @@ window.LIVE = {
   "geoAt": "2026-11-26T12:17:05Z"
  },
  "lugo": {
-  "geoAt": "2026-11-23T12:20:44Z"
+  "geoAt": "2026-11-29T11:51:06Z"
  },
  "lukum-vostok": {
   "geoAt": "2026-11-26T12:17:06Z"
  },
  "lustra": {
-  "geoAt": "2026-11-23T12:20:46Z"
+  "geoAt": "2026-11-29T11:51:07Z"
  },
  "m-te": {
   "geoAt": "2026-11-28T11:38:55Z"
@@ -1460,7 +1460,7 @@ window.LIVE = {
   "geoAt": "2026-11-28T11:38:36Z"
  },
  "mad-murphys": {
-  "geoAt": "2026-11-23T12:20:47Z"
+  "geoAt": "2026-11-29T11:51:09Z"
  },
  "mado": {
   "geoAt": "2026-11-27T12:05:17Z"
@@ -1469,22 +1469,22 @@ window.LIVE = {
   "geoAt": "2026-11-25T12:44:30Z"
  },
  "magnum": {
-  "geoAt": "2026-11-22T11:13:16Z"
+  "geoAt": "2026-11-29T11:49:19Z"
  },
  "magnum-2": {
-  "geoAt": "2026-11-22T11:13:17Z"
+  "geoAt": "2026-11-29T11:49:20Z"
  },
  "magnum-cash-carry-aksuat": {
-  "geoAt": "2026-11-23T12:19:41Z"
+  "geoAt": "2026-11-29T11:50:04Z"
  },
  "magnum-hyper-han-shatyr": {
-  "geoAt": "2026-11-23T12:19:38Z"
+  "geoAt": "2026-11-29T11:50:01Z"
  },
  "magnum-hyper-zhetysu-3": {
-  "geoAt": "2026-11-23T12:19:39Z"
+  "geoAt": "2026-11-29T11:50:02Z"
  },
  "magnum-supermarket": {
-  "geoAt": "2026-11-22T11:13:18Z"
+  "geoAt": "2026-11-29T11:49:21Z"
  },
  "maharaja": {
   "geoAt": "2026-11-26T12:17:08Z"
@@ -1580,7 +1580,7 @@ window.LIVE = {
   "geoAt": "2026-11-28T11:41:08Z"
  },
  "mazay": {
-  "geoAt": "2026-11-23T12:21:51Z"
+  "geoAt": "2026-11-29T11:52:12Z"
  },
  "mcdoner": {
   "geoAt": "2026-11-24T13:36:08Z"
@@ -1634,16 +1634,16 @@ window.LIVE = {
   "geoAt": "2026-11-25T12:42:39Z"
  },
  "mongol-bar": {
-  "geoAt": "2026-11-23T12:20:48Z"
+  "geoAt": "2026-11-29T11:51:10Z"
  },
  "monika": {
-  "geoAt": "2026-11-23T12:19:00Z"
+  "geoAt": "2026-11-29T11:49:23Z"
  },
  "morskoy-urozhay": {
   "geoAt": "2026-11-24T13:34:18Z"
  },
  "moskva": {
-  "geoAt": "2026-11-23T12:21:53Z"
+  "geoAt": "2026-11-29T11:52:13Z"
  },
  "mqdoner": {
   "geoAt": "2026-11-24T13:36:09Z"
@@ -1664,13 +1664,13 @@ window.LIVE = {
   "geoAt": "2026-11-24T13:36:14Z"
  },
  "mrpizza": {
-  "geoAt": "2026-11-23T12:19:05Z"
+  "geoAt": "2026-11-29T11:49:28Z"
  },
  "munchen-pub": {
   "geoAt": "2026-11-28T11:40:43Z"
  },
  "mur-mur": {
-  "geoAt": "2026-11-23T12:20:50Z"
+  "geoAt": "2026-11-29T11:51:12Z"
  },
  "musaka": {
   "geoAt": "2026-11-27T12:04:36Z"
@@ -1682,7 +1682,7 @@ window.LIVE = {
   "geoAt": "2026-11-24T13:35:15Z"
  },
  "myata-launzh": {
-  "geoAt": "2026-11-23T12:21:54Z"
+  "geoAt": "2026-11-29T11:52:14Z"
  },
  "myata-vyshka": {
   "geoAt": "2026-11-28T11:38:43Z"
@@ -1697,7 +1697,7 @@ window.LIVE = {
   "geoAt": "2026-11-26T12:19:32Z"
  },
  "napitki-the-bar": {
-  "geoAt": "2026-11-23T12:21:56Z"
+  "geoAt": "2026-11-29T11:52:16Z"
  },
  "naryn": {
   "geoAt": "2026-11-28T11:38:59Z"
@@ -1715,7 +1715,7 @@ window.LIVE = {
   "geoAt": "2026-11-24T13:35:47Z"
  },
  "nauryz-2": {
-  "geoAt": "2026-11-22T11:13:05Z"
+  "geoAt": "2026-11-29T11:49:08Z"
  },
  "navat": {
   "geoAt": "2026-11-27T12:04:17Z"
@@ -1736,13 +1736,13 @@ window.LIVE = {
   "geoAt": "2026-11-25T12:45:14Z"
  },
  "nepravda": {
-  "geoAt": "2026-11-23T12:21:57Z"
+  "geoAt": "2026-11-29T11:52:17Z"
  },
  "night-star-cafe": {
   "geoAt": "2026-11-26T12:17:15Z"
  },
  "nikulin": {
-  "geoAt": "2026-11-23T12:20:51Z"
+  "geoAt": "2026-11-29T11:51:13Z"
  },
  "nn-market": {
   "geoAt": "2026-11-24T13:33:57Z"
@@ -1809,7 +1809,7 @@ window.LIVE = {
   "geoAt": "2026-11-24T13:33:59Z"
  },
  "orient": {
-  "geoAt": "2026-11-23T12:20:53Z"
+  "geoAt": "2026-11-29T11:51:15Z"
  },
  "orient-lagman": {
   "geoAt": "2026-11-28T11:41:00Z"
@@ -1841,10 +1841,10 @@ window.LIVE = {
   "geoAt": "2026-11-26T12:17:24Z"
  },
  "papa-john-s": {
-  "geoAt": "2026-11-23T12:19:07Z"
+  "geoAt": "2026-11-29T11:49:30Z"
  },
  "papillon": {
-  "geoAt": "2026-11-23T12:20:54Z"
+  "geoAt": "2026-11-29T11:51:16Z"
  },
  "paradise": {
   "geoAt": "2026-11-25T12:42:46Z"
@@ -1853,7 +1853,7 @@ window.LIVE = {
   "geoAt": "2026-11-26T12:17:25Z"
  },
  "parok3-vapeshop": {
-  "geoAt": "2026-11-22T11:13:06Z"
+  "geoAt": "2026-11-29T11:49:09Z"
  },
  "pasta-la-vista": {
   "geoAt": "2026-11-26T12:17:26Z"
@@ -1880,7 +1880,7 @@ window.LIVE = {
   "geoAt": "2026-11-26T12:18:45Z"
  },
  "pegas": {
-  "geoAt": "2026-11-23T12:20:55Z"
+  "geoAt": "2026-11-29T11:51:17Z"
  },
  "pekarnya": {
   "geoAt": "2026-11-24T13:33:37Z"
@@ -1904,7 +1904,7 @@ window.LIVE = {
   "geoAt": "2026-11-28T11:40:21Z"
  },
  "phantom-craft-beer-bar-bottleshop": {
-  "geoAt": "2026-11-23T12:20:57Z"
+  "geoAt": "2026-11-29T11:51:19Z"
  },
  "philadelphia": {
   "geoAt": "2026-11-24T13:34:46Z"
@@ -1922,13 +1922,13 @@ window.LIVE = {
   "geoAt": "2026-11-27T12:05:26Z"
  },
  "pinta-2": {
-  "geoAt": "2026-11-23T12:22:04Z"
+  "geoAt": "2026-11-29T11:52:24Z"
  },
  "pinta-3": {
-  "geoAt": "2026-11-23T12:22:05Z"
+  "geoAt": "2026-11-29T11:52:25Z"
  },
  "pinta-bar": {
-  "geoAt": "2026-11-23T12:22:07Z"
+  "geoAt": "2026-11-29T11:52:26Z"
  },
  "pinta-premium": {
   "geoAt": "2026-11-26T12:17:36Z"
@@ -1940,16 +1940,16 @@ window.LIVE = {
   "geoAt": "2026-11-24T13:36:15Z"
  },
  "piv-ko": {
-  "geoAt": "2026-11-23T12:21:59Z"
+  "geoAt": "2026-11-29T11:52:19Z"
  },
  "pivmag": {
-  "geoAt": "2026-11-23T12:22:00Z"
+  "geoAt": "2026-11-29T11:52:20Z"
  },
  "pivnitsa": {
-  "geoAt": "2026-11-23T12:22:02Z"
+  "geoAt": "2026-11-29T11:52:22Z"
  },
  "pivolub": {
-  "geoAt": "2026-11-23T12:20:58Z"
+  "geoAt": "2026-11-29T11:51:20Z"
  },
  "pivovaroff": {
   "geoAt": "2026-11-26T12:18:47Z"
@@ -1958,13 +1958,13 @@ window.LIVE = {
   "geoAt": "2026-11-26T12:19:34Z"
  },
  "pizza-land": {
-  "geoAt": "2026-11-23T12:19:08Z"
+  "geoAt": "2026-11-29T11:49:32Z"
  },
  "pizza-milana": {
   "geoAt": "2026-11-26T12:19:36Z"
  },
  "pizza-pizza": {
-  "geoAt": "2026-11-23T12:19:10Z"
+  "geoAt": "2026-11-29T11:49:33Z"
  },
  "pizzburg": {
   "geoAt": "2026-11-24T13:34:49Z"
@@ -1979,13 +1979,13 @@ window.LIVE = {
   "geoAt": "2026-11-23T12:22:31Z"
  },
  "po-pravde-bar": {
-  "geoAt": "2026-11-23T12:21:00Z"
+  "geoAt": "2026-11-29T11:51:22Z"
  },
  "popeyes": {
-  "geoAt": "2026-11-23T12:19:11Z"
+  "geoAt": "2026-11-29T11:49:34Z"
  },
  "popeyes-2": {
-  "geoAt": "2026-11-23T12:19:12Z"
+  "geoAt": "2026-11-29T11:49:35Z"
  },
  "praha": {
   "geoAt": "2026-11-27T12:05:28Z"
@@ -2010,7 +2010,7 @@ window.LIVE = {
   "geoAt": "2026-11-26T12:17:37Z"
  },
  "publika": {
-  "geoAt": "2026-11-23T12:22:08Z"
+  "geoAt": "2026-11-29T11:52:27Z"
  },
  "pyatnitsa": {
   "geoAt": "2026-11-26T12:18:48Z"
@@ -2049,7 +2049,7 @@ window.LIVE = {
   "geoAt": "2026-11-25T12:44:36Z"
  },
  "queen-of-the-darkness": {
-  "geoAt": "2026-11-23T12:21:01Z"
+  "geoAt": "2026-11-29T11:51:23Z"
  },
  "quelle": {
   "geoAt": "2026-11-25T12:44:38Z"
@@ -2073,7 +2073,7 @@ window.LIVE = {
   "geoAt": "2026-11-24T13:35:49Z"
  },
  "record": {
-  "geoAt": "2026-11-23T12:21:03Z"
+  "geoAt": "2026-11-29T11:51:25Z"
  },
  "red-beer-bar": {
   "geoAt": "2026-11-28T11:40:46Z"
@@ -2085,13 +2085,13 @@ window.LIVE = {
   "geoAt": "2026-11-24T13:34:52Z"
  },
  "red-room": {
-  "geoAt": "2026-11-23T12:21:04Z"
+  "geoAt": "2026-11-29T11:51:26Z"
  },
  "renaissance": {
-  "geoAt": "2026-11-23T12:21:05Z"
+  "geoAt": "2026-11-29T11:51:28Z"
  },
  "reporter": {
-  "geoAt": "2026-11-23T12:21:07Z"
+  "geoAt": "2026-11-29T11:51:29Z"
  },
  "river-hall": {
   "geoAt": "2026-11-26T12:17:43Z"
@@ -2106,13 +2106,13 @@ window.LIVE = {
   "geoAt": "2026-11-26T12:20:05Z"
  },
  "roni-napolitana-2": {
-  "geoAt": "2026-11-23T12:19:14Z"
+  "geoAt": "2026-11-29T11:49:37Z"
  },
  "rox": {
-  "geoAt": "2026-11-23T12:21:08Z"
+  "geoAt": "2026-11-29T11:51:30Z"
  },
  "royal": {
-  "geoAt": "2026-11-23T12:22:09Z"
+  "geoAt": "2026-11-29T11:52:29Z"
  },
  "royal-restoran": {
   "geoAt": "2026-11-26T12:18:49Z"
@@ -2134,7 +2134,7 @@ window.LIVE = {
   "geoAt": "2026-11-24T13:34:53Z"
  },
  "salam-bro": {
-  "geoAt": "2026-11-23T12:19:36Z"
+  "geoAt": "2026-11-29T11:49:59Z"
  },
  "salam-bro-2": {
   "geoAt": "2026-11-24T13:34:54Z"
@@ -2188,7 +2188,7 @@ window.LIVE = {
   "geoAt": "2026-11-28T11:39:16Z"
  },
  "selfie": {
-  "geoAt": "2026-11-23T12:21:09Z"
+  "geoAt": "2026-11-29T11:51:32Z"
  },
  "sensilyo-coffee-house": {
   "geoAt": "2026-11-25T12:44:39Z"
@@ -2215,7 +2215,7 @@ window.LIVE = {
   "geoAt": "2026-11-27T12:04:16Z"
  },
  "shakepear-s-almaty": {
-  "geoAt": "2026-11-23T12:21:11Z"
+  "geoAt": "2026-11-29T11:51:33Z"
  },
  "shanyraq": {
   "geoAt": "2026-11-26T12:17:49Z"
@@ -2251,13 +2251,13 @@ window.LIVE = {
   "geoAt": "2026-11-23T12:22:27Z"
  },
  "sigma-market": {
-  "geoAt": "2026-11-23T12:21:12Z"
+  "geoAt": "2026-11-29T11:51:34Z"
  },
  "simitci": {
   "geoAt": "2026-11-26T12:20:08Z"
  },
  "sir-francis-drake": {
-  "geoAt": "2026-11-23T12:21:13Z"
+  "geoAt": "2026-11-29T11:51:36Z"
  },
  "six-coffee-wine": {
   "geoAt": "2026-11-27T12:08:00Z"
@@ -2266,52 +2266,52 @@ window.LIVE = {
   "geoAt": "2026-11-25T12:44:44Z"
  },
  "skvorechnik": {
-  "geoAt": "2026-11-23T12:22:11Z"
+  "geoAt": "2026-11-29T11:52:30Z"
  },
  "small": {
-  "geoAt": "2026-11-22T11:13:08Z"
+  "geoAt": "2026-11-29T11:49:10Z"
  },
  "small-2": {
-  "geoAt": "2026-11-22T11:13:09Z"
+  "geoAt": "2026-11-29T11:49:11Z"
  },
  "small-asia-park": {
-  "geoAt": "2026-11-23T12:19:44Z"
+  "geoAt": "2026-11-29T11:50:07Z"
  },
  "small-food": {
-  "geoAt": "2026-11-22T11:13:10Z"
+  "geoAt": "2026-11-29T11:49:13Z"
  },
  "small-food-panfilova": {
-  "geoAt": "2026-11-23T12:19:43Z"
+  "geoAt": "2026-11-29T11:50:06Z"
  },
  "smug-burger-bbq-bar": {
-  "geoAt": "2026-11-23T12:19:31Z"
+  "geoAt": "2026-11-29T11:49:53Z"
  },
  "social-coffee": {
   "geoAt": "2026-11-25T12:44:46Z"
  },
  "soho-bar": {
-  "geoAt": "2026-11-23T12:21:15Z"
+  "geoAt": "2026-11-29T11:51:38Z"
  },
  "soso": {
   "geoAt": "2026-11-27T12:03:57Z"
  },
  "spar": {
-  "geoAt": "2026-11-22T11:13:11Z"
+  "geoAt": "2026-11-29T11:49:14Z"
  },
  "spirit-bar": {
-  "geoAt": "2026-11-23T12:21:16Z"
+  "geoAt": "2026-11-29T11:51:39Z"
  },
  "spiros": {
   "geoAt": "2026-11-27T12:06:51Z"
  },
  "sport-bar-olimpiyskiy": {
-  "geoAt": "2026-11-23T12:21:17Z"
+  "geoAt": "2026-11-29T11:51:40Z"
  },
  "ssultan": {
   "geoAt": "2026-11-24T13:34:57Z"
  },
  "stalker": {
-  "geoAt": "2026-11-23T12:22:12Z"
+  "geoAt": "2026-11-29T11:52:32Z"
  },
  "starbucks": {
   "geoAt": "2026-11-27T12:07:42Z"
@@ -2329,7 +2329,7 @@ window.LIVE = {
   "geoAt": "2026-11-28T11:40:25Z"
  },
  "studio-69": {
-  "geoAt": "2026-11-23T12:21:19Z"
+  "geoAt": "2026-11-29T11:51:41Z"
  },
  "suhoy-zakon": {
   "geoAt": "2026-11-28T11:40:32Z"
@@ -2359,10 +2359,10 @@ window.LIVE = {
   "geoAt": "2026-11-26T12:19:39Z"
  },
  "sushi-room": {
-  "geoAt": "2026-11-23T12:21:20Z"
+  "geoAt": "2026-11-29T11:51:43Z"
  },
  "suzanna": {
-  "geoAt": "2026-11-23T12:21:22Z"
+  "geoAt": "2026-11-29T11:51:44Z"
  },
  "svaneti": {
   "geoAt": "2026-11-28T11:40:19Z"
@@ -2413,7 +2413,7 @@ window.LIVE = {
   "geoAt": "2026-11-28T11:40:27Z"
  },
  "tangiers-lounge-2": {
-  "geoAt": "2026-11-23T12:21:23Z"
+  "geoAt": "2026-11-29T11:51:45Z"
  },
  "tanuki": {
   "geoAt": "2026-11-27T12:05:01Z"
@@ -2458,13 +2458,13 @@ window.LIVE = {
   "geoAt": "2026-11-28T11:40:44Z"
  },
  "the-banka-bar-2": {
-  "geoAt": "2026-11-23T12:21:26Z"
+  "geoAt": "2026-11-29T11:51:48Z"
  },
  "the-coffee-point": {
-  "geoAt": "2026-11-23T12:21:25Z"
+  "geoAt": "2026-11-29T11:51:47Z"
  },
  "the-doner-na-uglyah": {
-  "geoAt": "2026-11-23T12:19:28Z"
+  "geoAt": "2026-11-29T11:49:50Z"
  },
  "the-kimbab": {
   "geoAt": "2026-11-25T12:42:51Z"
@@ -2482,16 +2482,16 @@ window.LIVE = {
   "geoAt": "2026-11-26T12:18:04Z"
  },
  "toimart": {
-  "geoAt": "2026-11-22T11:13:13Z"
+  "geoAt": "2026-11-29T11:49:16Z"
  },
  "toimart-2": {
   "geoAt": "2026-11-24T13:34:01Z"
  },
  "toimart-barys-iv": {
-  "geoAt": "2026-11-23T12:19:46Z"
+  "geoAt": "2026-11-29T11:50:09Z"
  },
  "toimart-zhandosova": {
-  "geoAt": "2026-11-23T12:19:47Z"
+  "geoAt": "2026-11-29T11:50:10Z"
  },
  "tok-burger": {
   "geoAt": "2026-11-27T12:05:39Z"
@@ -2536,10 +2536,10 @@ window.LIVE = {
   "geoAt": "2026-11-27T12:04:01Z"
  },
  "tri-samuraya": {
-  "geoAt": "2026-11-23T12:19:16Z"
+  "geoAt": "2026-11-29T11:49:39Z"
  },
  "tri-samuraya-2": {
-  "geoAt": "2026-11-23T12:19:18Z"
+  "geoAt": "2026-11-29T11:49:40Z"
  },
  "tsentr-plova-i-shashlyka": {
   "geoAt": "2026-11-27T12:04:02Z"
@@ -2563,10 +2563,10 @@ window.LIVE = {
   "geoAt": "2026-11-24T13:36:16Z"
  },
  "tuyskan-bar": {
-  "geoAt": "2026-11-23T12:21:28Z"
+  "geoAt": "2026-11-29T11:51:49Z"
  },
  "tvoy-traktir-na-zharokova": {
-  "geoAt": "2026-11-23T12:22:13Z"
+  "geoAt": "2026-11-29T11:52:33Z"
  },
  "tyubeteyka": {
   "geoAt": "2026-11-27T12:04:27Z"
@@ -2590,10 +2590,10 @@ window.LIVE = {
   "geoAt": "2026-11-28T11:38:13Z"
  },
  "uni-hub": {
-  "geoAt": "2026-11-22T11:12:59Z"
+  "geoAt": "2026-11-29T11:49:01Z"
  },
  "unicorn-pub": {
-  "geoAt": "2026-11-23T12:21:29Z"
+  "geoAt": "2026-11-29T11:51:51Z"
  },
  "urbo-capital-tower": {
   "geoAt": "2026-11-25T12:44:54Z"
@@ -2641,7 +2641,7 @@ window.LIVE = {
   "geoAt": "2026-11-26T12:20:18Z"
  },
  "victory-mexican-and-wild": {
-  "geoAt": "2026-11-23T12:21:31Z"
+  "geoAt": "2026-11-29T11:51:52Z"
  },
  "vilka": {
   "geoAt": "2026-11-24T13:35:41Z"
@@ -2689,7 +2689,7 @@ window.LIVE = {
   "geoAt": "2026-11-25T12:42:59Z"
  },
  "wl13bar": {
-  "geoAt": "2026-11-23T12:21:32Z"
+  "geoAt": "2026-11-29T11:51:54Z"
  },
  "wok-wok": {
   "geoAt": "2026-11-28T11:40:17Z"
@@ -2707,13 +2707,13 @@ window.LIVE = {
   "geoAt": "2026-11-26T12:18:11Z"
  },
  "yaposha": {
-  "geoAt": "2026-11-23T12:19:15Z"
+  "geoAt": "2026-11-29T11:49:38Z"
  },
  "yard-house": {
-  "geoAt": "2026-11-23T12:21:33Z"
+  "geoAt": "2026-11-29T11:51:55Z"
  },
  "yaryzhka": {
-  "geoAt": "2026-11-23T12:19:19Z"
+  "geoAt": "2026-11-29T11:49:42Z"
  },
  "yellow-food": {
   "geoAt": "2026-11-24T13:35:04Z"
@@ -2728,7 +2728,7 @@ window.LIVE = {
   "geoAt": "2026-11-23T12:22:29Z"
  },
  "zakuski-ohotnika": {
-  "geoAt": "2026-11-23T12:21:48Z"
+  "geoAt": "2026-11-29T11:52:09Z"
  },
  "zdes-i-seychas": {
   "geoAt": "2026-11-26T12:18:30Z"
@@ -2787,10 +2787,10 @@ window.LIVE = {
   "geoAt": "2026-11-26T12:18:29Z"
  },
  "zhuzha": {
-  "geoAt": "2026-11-22T11:13:14Z"
+  "geoAt": "2026-11-29T11:49:17Z"
  },
  "zion": {
-  "geoAt": "2026-11-23T12:21:35Z"
+  "geoAt": "2026-11-29T11:51:57Z"
  },
  "zip-mart": {
   "geoAt": "2026-11-24T13:34:04Z"
