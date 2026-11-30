@@ -8539,5 +8539,523 @@
 "osm": "n14381759011",
 "district": "Бостандыкский",
 "hours": "Mo-Su 11:00-00:00"
+},
+{
+"name": "Aigyr",
+"type": "Кафе",
+"kitchen": "grill",
+"cuisine": "Гриль, шашлык",
+"address": "улица Гоголя",
+"lat": 43.259777,
+"lon": 76.936253,
+"features": [
+"veranda"
+],
+"osm": "w1442421797",
+"district": "Алмалинский"
+},
+{
+"name": "Amazon",
+"type": "Кафе",
+"kitchen": "mixed",
+"cuisine": "Разная кухня",
+"address": "улица Жангельдина, 212а",
+"lat": 43.29138,
+"lon": 76.95385,
+"features": [
+"veranda"
+],
+"osm": "w783249950",
+"district": "Жетысуский"
+},
+{
+"name": "cheesy Cakes and Coffee",
+"type": "Кондитерская",
+"kitchen": "bakery",
+"cuisine": "Пекарня-кондитерская",
+"address": "улица Яссауи",
+"lat": 43.207872,
+"lon": 76.83611,
+"features": [],
+"osm": "n14143956316",
+"district": "Ауэзовский",
+"hours": "Mo-Fr 08:00-21:00; Sa,Su 10:00-18:00"
+},
+{
+"name": "Домашний Бисквит",
+"type": "Кондитерская",
+"kitchen": "bakery",
+"cuisine": "Пекарня-кондитерская",
+"address": "улица Айтеке Би, 21",
+"lat": 43.25941,
+"lon": 76.960138,
+"features": [],
+"osm": "n13430039705",
+"district": "Медеуский",
+"hours": "Mo-Su 07:30-22:00"
+},
+{
+"name": "Мамин Хлеб",
+"type": "Кондитерская",
+"kitchen": "bakery",
+"cuisine": "Пекарня-кондитерская",
+"address": "улица Маншук Маметовой, 45",
+"lat": 43.267189,
+"lon": 76.940414,
+"features": [],
+"osm": "n11827206235",
+"district": "Алмалинский",
+"hours": "Mo-Su 08:00-20:00"
+},
+{
+"name": "Маржан Отеген",
+"type": "Кондитерская",
+"kitchen": "bakery",
+"cuisine": "Пекарня-кондитерская",
+"address": "улица Навои, 6",
+"lat": 43.200489,
+"lon": 76.886186,
+"features": [
+"veranda"
+],
+"osm": "n9976785140",
+"district": "Бостандыкский"
+},
+{
+"name": "Нәзік",
+"type": "Кондитерская",
+"kitchen": "bakery",
+"cuisine": "Пекарня-кондитерская",
+"address": "улица Жандосова, 254",
+"lat": 43.175374,
+"lon": 76.791747,
+"features": [],
+"osm": "n14142269098",
+"district": "Наурызбайский",
+"hours": "Mo-Su 08:30-21:00"
+},
+{
+"name": "Пекатория",
+"type": "Кондитерская",
+"kitchen": "bakery",
+"cuisine": "Пекарня-кондитерская",
+"address": "проспект Ермека Серкебаева, 72",
+"lat": 43.210089,
+"lon": 76.898713,
+"features": [],
+"osm": "n9796493902",
+"district": "Бостандыкский",
+"hours": "Mo-Su 08:00-22:00"
+},
+{
+"name": "A-Coffee",
+"type": "Кофейня",
+"kitchen": "coffee",
+"cuisine": "Кофе",
+"address": "улица Жарокова, 275A",
+"lat": 43.213383,
+"lon": 76.902478,
+"features": [],
+"osm": "n14230562701",
+"district": "Бостандыкский"
+},
+{
+"name": "Adriano coffee",
+"type": "Кофейня",
+"kitchen": "coffee",
+"cuisine": "Кофе",
+"address": "улица Богенбай Батыра",
+"lat": 43.252595,
+"lon": 76.941318,
+"features": [],
+"osm": "n11023463146",
+"district": "Алмалинский"
+},
+{
+"name": "Americano",
+"type": "Кофейня",
+"kitchen": "coffee",
+"cuisine": "Кофе",
+"address": "улица Панфилова",
+"lat": 43.255965,
+"lon": 76.945089,
+"features": [],
+"osm": "n10758881167",
+"district": "Алмалинский"
+},
+{
+"name": "Cofee Corner",
+"type": "Кофейня",
+"kitchen": "coffee",
+"cuisine": "Кофе",
+"address": "проспект Сейфуллина, 500",
+"lat": 43.250732,
+"lon": 76.93408,
+"features": [],
+"osm": "n12876881142",
+"district": "Алмалинский"
+},
+{
+"name": "Espresso Lab",
+"type": "Кофейня",
+"kitchen": "coffee",
+"cuisine": "Кофе",
+"address": "улица Жолдасбекова, 111",
+"lat": 43.233572,
+"lon": 76.958384,
+"features": [],
+"osm": "n13261741640",
+"district": "Медеуский"
+},
+{
+"name": "Lati",
+"type": "Кофейня",
+"kitchen": "coffee",
+"cuisine": "Кофе",
+"address": "улица Ади Шарипова, 145/2",
+"lat": 43.244401,
+"lon": 76.922871,
+"features": [
+"veranda"
+],
+"osm": "n12875469070",
+"district": "Алмалинский"
+},
+{
+"name": "Perk",
+"type": "Кофейня",
+"kitchen": "coffee",
+"cuisine": "Кофе",
+"address": "проспект Абая, 4",
+"lat": 43.242617,
+"lon": 76.955329,
+"features": [],
+"osm": "n12862607240",
+"district": "Медеуский"
+},
+{
+"name": "Quick Stop coffee",
+"type": "Кофейня",
+"kitchen": "coffee",
+"cuisine": "Кофе",
+"address": "улица Бакшалы (Тастыбулак), 7/39",
+"lat": 43.184713,
+"lon": 76.82433,
+"features": [],
+"osm": "w1584918090",
+"district": "Наурызбайский"
+},
+{
+"name": "Zerna Coffee",
+"type": "Кофейня",
+"kitchen": "coffee",
+"cuisine": "Кофе",
+"address": "проспект Абая, 61",
+"lat": 43.242047,
+"lon": 76.936175,
+"features": [
+"veranda"
+],
+"osm": "n12850956153",
+"district": "Алмалинский"
+},
+{
+"name": "City Market 24/7",
+"type": "Магазин",
+"kitchen": "store",
+"cuisine": "Супермаркет",
+"address": "улица Утепова",
+"lat": 43.218682,
+"lon": 76.89837,
+"features": [
+"allday"
+],
+"osm": "n441032569",
+"district": "Бостандыкский",
+"hours": "24/7"
+},
+{
+"name": "Duken",
+"type": "Магазин",
+"kitchen": "store",
+"cuisine": "Супермаркет",
+"address": "улица Юрия Померанцева",
+"lat": 43.229855,
+"lon": 76.945552,
+"features": [],
+"osm": "n8332491341",
+"district": "Бостандыкский",
+"hours": "Mo-Fr 09:00-18:00"
+},
+{
+"name": "Mix Market",
+"type": "Магазин",
+"kitchen": "store",
+"cuisine": "Супермаркет",
+"address": "улица Куанышбаева",
+"lat": 43.232319,
+"lon": 76.860824,
+"features": [],
+"osm": "n13042585501",
+"district": "Ауэзовский",
+"hours": "Mo-Su 09:00-23:00"
+},
+{
+"name": "Арзан",
+"type": "Магазин",
+"kitchen": "store",
+"cuisine": "Супермаркет",
+"address": "проспект Райымбека",
+"lat": 43.241628,
+"lon": 76.817603,
+"features": [
+"allday"
+],
+"osm": "n636815191",
+"district": "Алатауский",
+"hours": "24/7"
+},
+{
+"name": "Беккер",
+"type": "Магазин",
+"kitchen": "store",
+"cuisine": "Супермаркет",
+"address": "улица Сатпаева",
+"lat": 43.233987,
+"lon": 76.889754,
+"features": [],
+"osm": "w51822938",
+"district": "Бостандыкский",
+"hours": "Mo-Su 08:00-22:00"
+},
+{
+"name": "Князь",
+"type": "Магазин",
+"kitchen": "store",
+"cuisine": "Супермаркет",
+"address": "улица Макатаева",
+"lat": 43.328398,
+"lon": 76.923005,
+"features": [],
+"osm": "n13483754801",
+"district": "Жетысуский",
+"hours": "Mo-Su 09:00-22:00"
+},
+{
+"name": "Мерей, 3й павильон",
+"type": "Магазин",
+"kitchen": "store",
+"cuisine": "Супермаркет",
+"address": "проспект Суюнбая, 2/6",
+"lat": 43.272656,
+"lon": 76.947813,
+"features": [],
+"osm": "n713002650",
+"district": "Жетысуский",
+"hours": "Mo-Fr 08:30-20:00"
+},
+{
+"name": "Моника",
+"type": "Магазин",
+"kitchen": "store",
+"cuisine": "Супермаркет",
+"address": "улица Шаляпина, 18",
+"lat": 43.210412,
+"lon": 76.844953,
+"features": [
+"allday"
+],
+"osm": "n4502731298",
+"district": "Ауэзовский",
+"hours": "24/7"
+},
+{
+"name": "Рахат",
+"type": "Магазин",
+"kitchen": "store",
+"cuisine": "Супермаркет",
+"address": "улица Тургут Озала",
+"lat": 43.250038,
+"lon": 76.881096,
+"features": [],
+"osm": "n6096776310",
+"district": "Алмалинский",
+"hours": "Mo-Sa 08:00-23:00"
+},
+{
+"name": "Столичный",
+"type": "Магазин",
+"kitchen": "store",
+"cuisine": "Супермаркет",
+"address": "проспект Абылай Хана, 120",
+"lat": 43.249261,
+"lon": 76.941273,
+"features": [],
+"osm": "n1508728707",
+"district": "Алмалинский"
+},
+{
+"name": "Техцентр",
+"type": "Магазин",
+"kitchen": "store",
+"cuisine": "Супермаркет",
+"address": "улица Мукагали Макатаева, 100",
+"lat": 43.263527,
+"lon": 76.94158,
+"features": [],
+"osm": "n6400022580",
+"district": "Алмалинский",
+"hours": "Mo-Fr 09:00-18:00"
+},
+{
+"name": "Универмаг \"El Mart",
+"type": "Магазин",
+"kitchen": "store",
+"cuisine": "Супермаркет",
+"address": "проспект Абая, 157А",
+"lat": 43.239109,
+"lon": 76.891332,
+"features": [],
+"osm": "n4526589991",
+"district": "Алмалинский",
+"hours": "Mo-Su 08:00-23:00"
+},
+{
+"name": "Хозяюшка",
+"type": "Магазин",
+"kitchen": "store",
+"cuisine": "Супермаркет",
+"address": "проспект Улугбека",
+"lat": 43.225487,
+"lon": 76.840829,
+"features": [],
+"osm": "n10971339991",
+"district": "Ауэзовский",
+"hours": "Mo-Su 08:00-22:00"
+},
+{
+"name": "Шолпан",
+"type": "Магазин",
+"kitchen": "store",
+"cuisine": "Супермаркет",
+"address": "улица Байсеитовой, 2",
+"lat": 43.240674,
+"lon": 76.945457,
+"features": [],
+"osm": "n5255422469",
+"district": "Бостандыкский",
+"hours": "Mo-Su 08:00-23:00"
+},
+{
+"name": "2D cafe essentai",
+"type": "Ресторан",
+"kitchen": "panasian",
+"cuisine": "Паназиатская",
+"address": "проспект Аль-Фараби, 116/20",
+"lat": 43.214656,
+"lon": 76.940292,
+"features": [],
+"osm": "n9812166920",
+"district": "Медеуский"
+},
+{
+"name": "Dam",
+"type": "Ресторан",
+"kitchen": "panasian",
+"cuisine": "Паназиатская",
+"address": "улица Брусиловского, 233",
+"lat": 43.236391,
+"lon": 76.878563,
+"features": [],
+"osm": "n10094883623",
+"district": "Бостандыкский"
+},
+{
+"name": "IST",
+"type": "Ресторан",
+"kitchen": "turkish",
+"cuisine": "Турецкая",
+"address": "проспект Аль-Фараби, 116/21",
+"lat": 43.213955,
+"lon": 76.940301,
+"features": [],
+"osm": "n7670775762",
+"district": "Медеуский"
+},
+{
+"name": "Shavlego",
+"type": "Ресторан",
+"kitchen": "georgian",
+"cuisine": "Грузинская",
+"address": "улица Наурызбай Батыра, 76",
+"lat": 43.256528,
+"lon": 76.936251,
+"features": [],
+"osm": "n11012403284",
+"district": "Алмалинский"
+},
+{
+"name": "Zor essentai",
+"type": "Ресторан",
+"kitchen": "european",
+"cuisine": "Европейская",
+"address": "проспект Аль-Фараби, 116/25",
+"lat": 43.214733,
+"lon": 76.939868,
+"features": [],
+"osm": "n9812166922",
+"district": "Медеуский"
+},
+{
+"name": "Бочонок",
+"type": "Ресторан",
+"kitchen": "mixed",
+"cuisine": "Разная кухня",
+"address": "проспект Назарбаева, 193",
+"lat": 43.23984,
+"lon": 76.948336,
+"features": [],
+"osm": "n4617488474",
+"district": "Бостандыкский"
+},
+{
+"name": "Бочонок",
+"type": "Ресторан",
+"kitchen": "mixed",
+"cuisine": "Разная кухня",
+"address": "улица Мустафина",
+"lat": 43.201547,
+"lon": 76.879001,
+"features": [
+"veranda"
+],
+"osm": "n4216587475",
+"district": "Бостандыкский"
+},
+{
+"name": "фотосстудия 2Stula.Studio",
+"type": "Ресторан",
+"kitchen": "mixed",
+"cuisine": "Разная кухня",
+"address": "улица Радостовца, 72/1",
+"lat": 43.243634,
+"lon": 76.89186,
+"features": [],
+"osm": "n13017080010",
+"district": "Алмалинский"
+},
+{
+"name": "Чайхана Navat Есентай",
+"type": "Ресторан",
+"kitchen": "uzbek",
+"cuisine": "Узбекская",
+"address": "проспект Аль-Фараби, 77/1",
+"lat": 43.219749,
+"lon": 76.928535,
+"features": [
+"veranda"
+],
+"osm": "n9792046812",
+"district": "Бостандыкский"
 }
 ]
