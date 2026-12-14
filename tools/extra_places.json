@@ -9549,5 +9549,502 @@
 "features": [],
 "osm": "n6887652986",
 "district": "Медеуский"
+},
+{
+"name": "Bal",
+"type": "Кафе",
+"kitchen": "mixed",
+"cuisine": "Разная кухня",
+"address": "проспект Достык, 89Г",
+"lat": 43.237676,
+"lon": 76.95719,
+"features": [],
+"osm": "n14306480316",
+"district": "Медеуский"
+},
+{
+"name": "Marani",
+"type": "Кафе",
+"kitchen": "mixed",
+"cuisine": "Разная кухня",
+"address": "Сайран",
+"lat": 43.232853,
+"lon": 76.868517,
+"features": [],
+"osm": "w1457402689",
+"district": "Ауэзовский",
+"hours": "Mo-Fr 10:00-24:00"
+},
+{
+"name": "March March",
+"type": "Кафе",
+"kitchen": "mixed",
+"cuisine": "Разная кухня",
+"address": "Терренкур",
+"lat": 43.227884,
+"lon": 76.965543,
+"features": [
+"veranda"
+],
+"osm": "w1168455487",
+"district": "Медеуский"
+},
+{
+"name": "Panda Lounge",
+"type": "Кафе",
+"kitchen": "mixed",
+"cuisine": "Разная кухня",
+"address": "улица Кажымукана, 49",
+"lat": 43.225727,
+"lon": 76.954666,
+"features": [],
+"osm": "n12613332330",
+"district": "Медеуский"
+},
+{
+"name": "Pizza Ramen",
+"type": "Кафе",
+"kitchen": "pizza",
+"cuisine": "Пицца",
+"address": "улица Гоголя, 2",
+"lat": 43.260887,
+"lon": 76.964609,
+"features": [],
+"osm": "n11217865731",
+"district": "Медеуский"
+},
+{
+"name": "Sana Kitchen",
+"type": "Кафе",
+"kitchen": "mixed",
+"cuisine": "Разная кухня",
+"address": "проспект Абылай Хана, 123",
+"lat": 43.248174,
+"lon": 76.942001,
+"features": [],
+"osm": "n11014507313",
+"district": "Алмалинский"
+},
+{
+"name": "Silla",
+"type": "Кафе",
+"kitchen": "mixed",
+"cuisine": "Разная кухня",
+"address": "проспект Назарбаева, 42",
+"lat": 43.265865,
+"lon": 76.945716,
+"features": [],
+"osm": "n14359751256",
+"district": "Медеуский"
+},
+{
+"name": "Steklo гриль-бар",
+"type": "Кафе",
+"kitchen": "grill",
+"cuisine": "Гриль, шашлык",
+"address": "улица Жангельдина, 166",
+"lat": 43.286948,
+"lon": 76.954512,
+"features": [
+"veranda"
+],
+"osm": "w783247647",
+"district": "Жетысуский"
+},
+{
+"name": "Teadot",
+"type": "Кафе",
+"kitchen": "mixed",
+"cuisine": "Разная кухня",
+"address": "проспект Абая, 37",
+"lat": 43.242797,
+"lon": 76.947894,
+"features": [],
+"osm": "n12864204162",
+"district": "Алмалинский"
+},
+{
+"name": "Tengri",
+"type": "Кафе",
+"kitchen": "mixed",
+"cuisine": "Разная кухня",
+"address": "улица Таттимбета, 9/1",
+"lat": 43.222738,
+"lon": 76.96833,
+"features": [],
+"osm": "w771263237",
+"district": "Медеуский"
+},
+{
+"name": "The Office Nargilia",
+"type": "Кафе",
+"kitchen": "mixed",
+"cuisine": "Разная кухня",
+"address": "улица Сулейменова, 26А",
+"lat": 43.210664,
+"lon": 76.878558,
+"features": [
+"veranda"
+],
+"osm": "n7955643440",
+"district": "Ауэзовский"
+},
+{
+"name": "Tomchi",
+"type": "Кафе",
+"kitchen": "mixed",
+"cuisine": "Разная кухня",
+"address": "проспект Абая, 47",
+"lat": 43.24246,
+"lon": 76.942599,
+"features": [
+"veranda"
+],
+"osm": "n11521549373",
+"district": "Алмалинский"
+},
+{
+"name": "Mixue",
+"type": "Кондитерская",
+"kitchen": "bakery",
+"cuisine": "Пекарня-кондитерская",
+"address": "проспект Абылай Хана, 66",
+"lat": 43.2604,
+"lon": 76.941091,
+"features": [],
+"osm": "n13722861426",
+"district": "Алмалинский"
+},
+{
+"name": "SkyBerry",
+"type": "Кондитерская",
+"kitchen": "bakery",
+"cuisine": "Пекарня-кондитерская",
+"address": "проспект Достык, 232",
+"lat": 43.224976,
+"lon": 76.962683,
+"features": [],
+"osm": "n10086639017",
+"district": "Медеуский"
+},
+{
+"name": "Oysh Coffee",
+"type": "Кофейня",
+"kitchen": "coffee",
+"cuisine": "Кофе",
+"address": "проспект Абая",
+"lat": 43.241239,
+"lon": 76.934796,
+"features": [],
+"osm": "n12848558020",
+"district": "Бостандыкский"
+},
+{
+"name": "Petit",
+"type": "Кофейня",
+"kitchen": "coffee",
+"cuisine": "Кофе",
+"address": "улица Байсеитовой, 45",
+"lat": 43.241058,
+"lon": 76.944597,
+"features": [],
+"osm": "n14021860501",
+"district": "Бостандыкский"
+},
+{
+"name": "Seventy Coffee",
+"type": "Кофейня",
+"kitchen": "coffee",
+"cuisine": "Кофе",
+"address": "проспект Абая, 115",
+"lat": 43.239821,
+"lon": 76.902298,
+"features": [
+"veranda"
+],
+"osm": "n5774442253",
+"district": "Алмалинский"
+},
+{
+"name": "Six Coffee+Wine",
+"type": "Кофейня",
+"kitchen": "coffee",
+"cuisine": "Кофе",
+"address": "улица Богенбай батыра, 117",
+"lat": 43.253507,
+"lon": 76.94809,
+"features": [],
+"osm": "n13934910102",
+"district": "Медеуский"
+},
+{
+"name": "Sketo",
+"type": "Кофейня",
+"kitchen": "coffee",
+"cuisine": "Кофе",
+"address": "улица Бекхожина, 6",
+"lat": 43.246811,
+"lon": 76.960524,
+"features": [],
+"osm": "n14400997885",
+"district": "Медеуский"
+},
+{
+"name": "Trend",
+"type": "Кофейня",
+"kitchen": "coffee",
+"cuisine": "Кофе",
+"address": "проспект Абая",
+"lat": 43.242205,
+"lon": 76.938547,
+"features": [
+"veranda"
+],
+"osm": "n11910154569",
+"district": "Алмалинский"
+},
+{
+"name": "WeDrink",
+"type": "Кофейня",
+"kitchen": "coffee",
+"cuisine": "Кофе",
+"address": "улица Пушкина, 41",
+"lat": 43.263296,
+"lon": 76.952398,
+"features": [],
+"osm": "n13227411660",
+"district": "Медеуский"
+},
+{
+"name": "Wedrink",
+"type": "Кофейня",
+"kitchen": "coffee",
+"cuisine": "Кофе",
+"address": "проспект Жибек Жолы, 39",
+"lat": 43.263376,
+"lon": 76.958064,
+"features": [],
+"osm": "n13363934026",
+"district": "Медеуский"
+},
+{
+"name": "City mixx HOME",
+"type": "Ресторан",
+"kitchen": "mixed",
+"cuisine": "Разная кухня",
+"address": "улица Шевченко, 99",
+"lat": 43.24525,
+"lon": 76.92735,
+"features": [],
+"osm": "n4212044597",
+"district": "Алмалинский"
+},
+{
+"name": "Manga Sushi",
+"type": "Ресторан",
+"kitchen": "japanese",
+"cuisine": "Японская",
+"address": "улица Сатпаева",
+"lat": 43.23408,
+"lon": 76.875637,
+"features": [],
+"osm": "n10094883625",
+"district": "Бостандыкский"
+},
+{
+"name": "Marrone Rosso",
+"type": "Ресторан",
+"kitchen": "mixed",
+"cuisine": "Разная кухня",
+"address": "улица Жамбыла",
+"lat": 43.247918,
+"lon": 76.947284,
+"features": [],
+"osm": "n4418418789",
+"district": "Алмалинский"
+},
+{
+"name": "Namaste",
+"type": "Ресторан",
+"kitchen": "indian",
+"cuisine": "Индийская",
+"address": "улица Пожарского, 2",
+"lat": 43.236941,
+"lon": 76.927551,
+"features": [],
+"osm": "n1529492866",
+"district": "Бостандыкский"
+},
+{
+"name": "Ocean Basket",
+"type": "Ресторан",
+"kitchen": "seafood",
+"cuisine": "Морепродукты",
+"address": "улица Жолдасбекова",
+"lat": 43.233764,
+"lon": 76.956243,
+"features": [],
+"osm": "n6549848286",
+"district": "Медеуский"
+},
+{
+"name": "Panda",
+"type": "Ресторан",
+"kitchen": "mixed",
+"cuisine": "Разная кухня",
+"address": "улица Ауэзова, 104А",
+"lat": 43.235391,
+"lon": 76.904872,
+"features": [],
+"osm": "n1456448627",
+"district": "Бостандыкский"
+},
+{
+"name": "Percorso",
+"type": "Ресторан",
+"kitchen": "italian",
+"cuisine": "Итальянская",
+"address": "улица Гоголя, 87",
+"lat": 43.259995,
+"lon": 76.943416,
+"features": [],
+"osm": "n5378050298",
+"district": "Алмалинский"
+},
+{
+"name": "Public Cafe",
+"type": "Ресторан",
+"kitchen": "mixed",
+"cuisine": "Разная кухня",
+"address": "улица Тимирязева, 28В",
+"lat": 43.229479,
+"lon": 76.932743,
+"features": [],
+"osm": "n6684748486",
+"district": "Бостандыкский"
+},
+{
+"name": "Rodem",
+"type": "Ресторан",
+"kitchen": "mixed",
+"cuisine": "Разная кухня",
+"address": "проспект Абылай Хана, 64",
+"lat": 43.261286,
+"lon": 76.941025,
+"features": [],
+"osm": "n4529743043",
+"district": "Алмалинский"
+},
+{
+"name": "Shipudim",
+"type": "Ресторан",
+"kitchen": "mixed",
+"cuisine": "Разная кухня",
+"address": "улица Ауэзова, 56г",
+"lat": 43.245828,
+"lon": 76.90363,
+"features": [
+"veranda"
+],
+"osm": "n12860677538",
+"district": "Алмалинский"
+},
+{
+"name": "Silver Spoon",
+"type": "Ресторан",
+"kitchen": "mixed",
+"cuisine": "Разная кухня",
+"address": "улица Шевченко, 154",
+"lat": 43.24402,
+"lon": 76.916824,
+"features": [
+"veranda"
+],
+"osm": "n3805306632",
+"district": "Алмалинский"
+},
+{
+"name": "Sydyk",
+"type": "Ресторан",
+"kitchen": "mixed",
+"cuisine": "Разная кухня",
+"address": "улица Желтоксан, 155",
+"lat": 43.244695,
+"lon": 76.940703,
+"features": [],
+"osm": "n5885128538",
+"district": "Алмалинский"
+},
+{
+"name": "Thai Food 6",
+"type": "Ресторан",
+"kitchen": "panasian",
+"cuisine": "Паназиатская",
+"address": "улица Ньютона",
+"lat": 43.233409,
+"lon": 76.960042,
+"features": [],
+"osm": "n13840019145",
+"district": "Медеуский"
+},
+{
+"name": "The Green House",
+"type": "Ресторан",
+"kitchen": "mixed",
+"cuisine": "Разная кухня",
+"address": "проспект Достык, 341",
+"lat": 43.208198,
+"lon": 76.969205,
+"features": [],
+"osm": "n7025799636",
+"district": "Медеуский"
+},
+{
+"name": "Vapiano",
+"type": "Ресторан",
+"kitchen": "italian",
+"cuisine": "Итальянская",
+"address": "улица Пушкина, 114",
+"lat": 43.2461,
+"lon": 76.955079,
+"features": [],
+"osm": "n12091473322",
+"district": "Медеуский"
+},
+{
+"name": "VIP Staut Beer Bar",
+"type": "Ресторан",
+"kitchen": "mixed",
+"cuisine": "Разная кухня",
+"address": "улица Сатпаева, 27А",
+"lat": 43.237616,
+"lon": 76.929758,
+"features": [],
+"osm": "w246762481",
+"district": "Бостандыкский"
+},
+{
+"name": "Yurta",
+"type": "Ресторан",
+"kitchen": "mixed",
+"cuisine": "Разная кухня",
+"address": "проспект Достык, 106г",
+"lat": 43.241564,
+"lon": 76.957405,
+"features": [],
+"osm": "n13678980601",
+"district": "Медеуский"
+},
+{
+"name": "Zheti Kazyna",
+"type": "Ресторан",
+"kitchen": "panasian",
+"cuisine": "Паназиатская",
+"address": "улица Мукагали Макатаева, 88",
+"lat": 43.263547,
+"lon": 76.942599,
+"features": [],
+"osm": "n5036863321",
+"district": "Алмалинский"
 }
 ]
