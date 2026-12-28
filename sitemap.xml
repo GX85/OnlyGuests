@@ -2,22 +2,27 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://onlyguests.vercel.app/</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/arabica</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/georgian</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/101-dump</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/127-1</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/27-whiskey-bar</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/2d-cafe-essentai</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/a-tea</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/a-coffee</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/a-store</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/abadan-alash</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/abay</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/abay-kok-tobe</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/acxaha</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/adriano-coffee</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/adriano-coffee-2</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/agosto-coffee</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/aigyr</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/aiva</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/aiza-neo-bistro</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/aiza-neo-bistro-2</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/alani</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/alazany</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/aldavai</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/alibaba-kebab-house</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/all-saints</loc><lastmod>2026-10-28</lastmod></url>
@@ -27,7 +32,9 @@
   <url><loc>https://onlyguests.vercel.app/place/almaty-doner</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/almaty-doner-2</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/alsi</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/altyn-adam</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/altyn-saqa-bilyard</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/amador-dance-bar</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/amazon</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/amber-bar-and-beer</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/americano</loc><lastmod>2026-10-28</lastmod></url>
@@ -35,25 +42,33 @@
   <url><loc>https://onlyguests.vercel.app/place/ami</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/amici</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/andric-burgers</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/anytime</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/aqsay-doner</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/arabica-city-cafe</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/arabica-coffee-house</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/arabica-speciality-coffee</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/arizona-coffee</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/arizona-coffee-almaty</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/armada-tts</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/aroma</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/art-cafe-muse</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/art-lunch</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/as-qazan</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/asia-fusion</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/aspan-terrenqour</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/aspandiyar</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/assorti-arena</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/astra</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/ata-doner</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/atash-doner</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/atea</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/atlas-cafe</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/augustin</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/aura</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/aurora</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/auyl</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/avatar</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/ayou</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/bahandi</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/bahandi-2</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/bahandi-3</loc><lastmod>2026-10-28</lastmod></url>
@@ -63,10 +78,15 @@
   <url><loc>https://onlyguests.vercel.app/place/baharat</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/bakelove</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/bal</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/bal-2</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/balcony-brasserie</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/banollo</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/banu</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/bao-sushi-noodles-bar</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/bar-fly</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/bar-no-7</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/bar-suzanna</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/barakat</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/barakat-burger</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/barista-coffee</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/bariton</loc><lastmod>2026-10-28</lastmod></url>
@@ -84,10 +104,12 @@
   <url><loc>https://onlyguests.vercel.app/place/beerday</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/belissimo-pizza</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/bella-ciao</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/bellagio</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/benedict</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/bento-cakes</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/bereket</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/bergamot</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/bes-tandyr</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/besh-kazan</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/big-apple</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/big-apple-2</loc><lastmod>2026-10-28</lastmod></url>
@@ -99,6 +121,7 @@
   <url><loc>https://onlyguests.vercel.app/place/black-star-burger</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/black-star-doner</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/blanca</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/bollywood</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/bon-bon</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/bostan-coffee</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/breakfast-martini-bar</loc><lastmod>2026-10-28</lastmod></url>
@@ -119,6 +142,7 @@
   <url><loc>https://onlyguests.vercel.app/place/caffe-del-teatro</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/capito</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/casablanca</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/central-coffee</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/cesky-pivovar</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/chacha</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/chalet</loc><lastmod>2026-10-28</lastmod></url>
@@ -274,6 +298,7 @@
   <url><loc>https://onlyguests.vercel.app/place/gogra</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/golden-sky</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/good-life</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/goodbeef-steakhouse</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/grand-coffee</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/grand-zina</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/grano</loc><lastmod>2026-10-28</lastmod></url>
@@ -368,6 +393,7 @@
   <url><loc>https://onlyguests.vercel.app/place/ladoni</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/lakomka-foods</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/lakomka-foods-2</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/lali</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/lalu-cake</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/langman-town</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/lanzhou</loc><lastmod>2026-10-28</lastmod></url>
@@ -432,6 +458,7 @@
   <url><loc>https://onlyguests.vercel.app/place/mcdoner</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/meat-fire-express</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/medeu-visit-center</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/medina</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/medovic</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/medovic-2</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/megafish</loc><lastmod>2026-10-28</lastmod></url>
@@ -805,6 +832,7 @@
   <url><loc>https://onlyguests.vercel.app/place/begemot</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/bekker</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/bekker-i-ko</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/belyy-slon</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/bilyard</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/biskvit</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/bla-bla-bar</loc><lastmod>2026-10-28</lastmod></url>
@@ -993,6 +1021,7 @@
   <url><loc>https://onlyguests.vercel.app/place/royal-restoran</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/salem</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/salon-vkusa</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/salsabyl</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/samsa</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/samsa-2</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/saray-bar</loc><lastmod>2026-10-28</lastmod></url>
@@ -1006,26 +1035,33 @@
   <url><loc>https://onlyguests.vercel.app/place/suhoy-zakon</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/schaste</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/se-se</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/taverna-shmel</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/tagam</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/tagam-2</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/tagam-3</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/tamada</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/tamasha</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/tandyr-nan</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/tandyrnaya</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/tanuki-2</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/tanuki-3</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/taraz</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/tvoy-traktir-na-zharokova</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/teatralka</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/teplitsa</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/teplitsa-2</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/terrenkur</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/tehtsentr</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/tolstyy-dzhimmi</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/traktir-medved-2</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/traktir-medved</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/trdelnik</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/tri-samuraya</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/tri-samuraya-2</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/tulpar</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/turandot-3</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/turetskiy-doner</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/tushpara-pelmennaya</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/tyubeteyka</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/tyubeteyka-2</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/tyubeteyka-3</loc><lastmod>2026-10-28</lastmod></url>
@@ -1048,6 +1084,7 @@
   <url><loc>https://onlyguests.vercel.app/place/hozyayushka</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/horoshiy-god</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/hose-hosper</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/hose-i-hosper</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/hohlushka</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/tsentr-plova-i-shashlyka</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/chayla-kitchen</loc><lastmod>2026-10-28</lastmod></url>
@@ -1055,6 +1092,7 @@
   <url><loc>https://onlyguests.vercel.app/place/chayhana-navat-esentay</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/chafanka</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/chachapuri</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/chashka</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/chebureki</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/cheburechnaya-1</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/chestnyy</loc><lastmod>2026-10-28</lastmod></url>
@@ -1065,6 +1103,7 @@
   <url><loc>https://onlyguests.vercel.app/place/shah</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/shashaykoff</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/shashlyk</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/shashlyk-ot-ali</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/shashlykoff</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/shashlychnaya-na-popova</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/shashlychnyy-dvor</loc><lastmod>2026-10-28</lastmod></url>
@@ -1073,6 +1112,7 @@
   <url><loc>https://onlyguests.vercel.app/place/sholpan</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/schuka-bistro</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/emil</loc><lastmod>2026-10-28</lastmod></url>
+  <url><loc>https://onlyguests.vercel.app/place/yubileynyy</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/yug22</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/yunost</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://onlyguests.vercel.app/place/yaryzhka</loc><lastmod>2026-10-28</lastmod></url>
